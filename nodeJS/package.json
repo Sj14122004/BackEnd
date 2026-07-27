@@ -1,0 +1,13 @@
+{
+  "name": "first",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "shivam joshi",
+  
+  "main": "moduleExports.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module"
+}
